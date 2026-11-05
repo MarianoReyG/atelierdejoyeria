@@ -6,6 +6,8 @@ import Home from "./pages/Home";
 import InitialCourseDetail from "./pages/CoursesDetails/InitialCourseDetail";
 import RepairCourseDetail from "./pages/CoursesDetails/RepairCourseDetail";
 import DrawingCourseDetail from "./pages/CoursesDetails/DrawingCourseDetail";
+import SilverCastingCourseDetail from "./pages/CoursesDetails/SilverCastingCourseDetail";
+import Workshop from "./pages/CoursesDetails/Workshop";
 import Navbar from "./components/Navbar";
 import StudentWorkDetail from "./pages/StudentWorkDetail";
 import ScrollToTop from "./components/ScrollToTop";
@@ -33,6 +35,11 @@ function App() {
             path="/cursos/taller-dibujo-de-joyas"
             element={<DrawingCourseDetail />}
           ></Route>
+          <Route
+            path="/cursos/taller-fundicion-y-laminado"
+            element={<SilverCastingCourseDetail />}
+          ></Route>
+          <Route path="/cursos/workshop" element={<Workshop />}></Route>
           <Route
             path="/trabajos-de-alumnos"
             element={<StudentWorkDetail />}

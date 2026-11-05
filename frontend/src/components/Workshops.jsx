@@ -100,6 +100,88 @@ function Workshops() {
 
         <div className="flex flex-col lg:flex-row-reverse gap-10 items-center">
           <motion.img
+            src="/silvercasting.png"
+            alt=""
+            className="w-full lg:w-1/2 lg:h-[400px] object-cover rounded-xl"
+            initial={{
+              clipPath: "inset(0 100% 0 0)",
+            }}
+            whileInView={{
+              clipPath: "inset(0 0% 0 0)",
+            }}
+            viewport={{ once: true }}
+            transition={{
+              duration: 1.2,
+              ease: [0.77, 0, 0.175, 1],
+            }}
+          />
+
+          <div className="lg:w-1/2 space-y-5">
+            <h3 className="text-2xl lg:text-3xl font-[clashDisplay]">
+              Taller de Fundición y Laminado de Plata
+            </h3>
+
+            <p className="text-base text-gray-600 leading-relaxed">
+              Fundí plata de piezas viejas o granalla de plata pura y
+              transformala en chapa, hilo o fleje para tus próximos proyectos.
+            </p>
+
+            <p className="text-sm font-medium text-gray-500">
+              No se requiere experiencia previa
+            </p>
+
+            <Link
+              to="/cursos/taller-fundicion-y-laminado"
+              className="inline-block mt-4 border border-[#334155] px-6 py-3 text-sm font-medium hover:bg-[#334155] hover:text-white transition rounded-sm"
+            >
+              Más información
+            </Link>
+          </div>
+        </div>
+
+        <div className="flex flex-col lg:flex-row gap-10 items-center">
+          <motion.img
+            src="/workshop.jpeg"
+            alt=""
+            className="w-full lg:w-1/2 lg:h-[400px] object-cover rounded-xl"
+            initial={{
+              clipPath: "inset(0 100% 0 0)",
+            }}
+            whileInView={{
+              clipPath: "inset(0 0% 0 0)",
+            }}
+            viewport={{ once: true }}
+            transition={{
+              duration: 1.2,
+              ease: [0.77, 0, 0.175, 1],
+            }}
+          />
+
+          <div className="lg:w-1/2 space-y-5">
+            <h3 className="text-2xl lg:text-3xl font-[clashDisplay]">
+              Workshop de Joyería para compartir
+            </h3>
+
+            <p className="text-base text-gray-600 leading-relaxed">
+              Vengan a hacer sus propias joyas en un Workshop exclusivo para
+              ustedes
+            </p>
+
+            <p className="text-sm font-medium text-gray-500">
+              No se requiere experiencia previa
+            </p>
+
+            <Link
+              to="/cursos/workshop"
+              className="inline-block mt-4 border border-[#334155] px-6 py-3 text-sm font-medium hover:bg-[#334155] hover:text-white transition rounded-sm"
+            >
+              Más información
+            </Link>
+          </div>
+        </div>
+
+        <div className="flex flex-col lg:flex-row-reverse gap-10 items-center">
+          <motion.img
             src="/a25.jpeg"
             alt=""
             className="w-full lg:w-1/2 lg:h-[400px] object-cover rounded-xl"

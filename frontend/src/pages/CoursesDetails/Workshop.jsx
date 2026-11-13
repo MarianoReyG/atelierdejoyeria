@@ -91,7 +91,7 @@ function Workshop() {
 
                   <div className="space-y-5">
                     <div>
-                      <p className="text-3xl font-medium">$50.000 c/u</p>
+                      <p className="text-3xl font-medium">$65.000 c/u</p>
 
                       <p className="mt-5 text-gray-600 leading-relaxed">
                         Reserva: se abona por adelantado el 50 % del valor por
